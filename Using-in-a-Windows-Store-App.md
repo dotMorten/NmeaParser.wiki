@@ -8,6 +8,8 @@ Ensure the bluetooth capability is enabled by opening package.appxmanifest in a 
 ```
 See more here on bluetooth device capabilities in WinStore: http://msdn.microsoft.com/en-us/library/windows/apps/dn263090.aspx
 
+Make sure your Bluetooth device is paired with your Windows Device.
+
 ```
 //Get list of devices
 string serialDeviceType = RfcommDeviceService.GetDeviceSelector(RfcommServiceId.SerialPort);
