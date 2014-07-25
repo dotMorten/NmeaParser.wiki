@@ -36,7 +36,7 @@ namespace SampleApp.WinDesktop
 					{
 						Course = rmc.Course,
 						Speed = rmc.Speed,
-						Location = new Esri.ArcGISRuntime.Geometry.MapPoint(rmc.Longitude, rmc.Latitude, SpatialReferences.Wgs84)
+						Location = new MapPoint(rmc.Longitude, rmc.Latitude, SpatialReferences.Wgs84)
 					});
 				}
 			}
