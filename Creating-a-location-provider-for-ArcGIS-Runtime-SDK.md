@@ -1,4 +1,4 @@
-Below is an implementation for use with the ArcGIS Runtime SDK. Use this location provider on the MapView's LocationDisplay to send it location data to display your current location on a map.
+Below is an implementation for use with the ArcGIS Runtime SDK. Use this location provider on the MapView's LocationDisplay to send it location data from your NMEA device to display your current location on a map.
 
 Usage:
 ```
