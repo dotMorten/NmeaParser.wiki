@@ -29,5 +29,4 @@ private void device_NmeaMessageReceived(NmeaParser.NmeaDevice sender, NmeaParser
 {
    // called when a message is received
 }
-
 ```
