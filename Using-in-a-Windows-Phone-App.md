@@ -1,4 +1,7 @@
 Ensure the "ID_CAP_PROXIMITY" capability is enabled in the WMAppManifest.xml file.
+
+Make sure your Bluetooth device is paired with the phone.
+
 ```
 
 // Search for all paired devices
