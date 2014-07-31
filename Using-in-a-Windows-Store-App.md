@@ -1,5 +1,5 @@
 Ensure the bluetooth capability is enabled by opening package.appxmanifest in a text editor, and add the following to the <Capabilities> section:
-```
+```xml
     <m2:DeviceCapability Name="bluetooth.rfcomm">
       <m2:Device Id="any">
         <m2:Function Type="name:serialPort" />
@@ -10,7 +10,7 @@ See more here on bluetooth device capabilities in WinStore: http://msdn.microsof
 
 Make sure your Bluetooth device is paired with your Windows Device.
 
-```
+```csharp
 //Get list of devices
 string serialDeviceType = RfcommDeviceService.GetDeviceSelector(RfcommServiceId.SerialPort);
 var devices = await DeviceInformation.FindAllAsync(serialDeviceType);
