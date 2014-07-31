@@ -1,14 +1,14 @@
 Below is an implementation for use with the [ArcGIS Runtime SDK for .NET](http://developers.arcgis.com/net). Use this location provider on the MapView's LocationDisplay to send it location data from your NMEA device to display your current location on a map.
 
-Usage:
-```
+**Usage:**
+```csharp
 NmeaParser.NmeaDevice device = new NmeaParser.NmeaFileDevice("NmeaSampleData.txt");
 mapView.LocationDisplay.LocationProvider = new NmeaLocationProvider(device);
 mapView.LocationDisplay.IsEnabled = true;
 ```
 
 **NmeaLocationProvider.cs**
-```
+```csharp
 using Esri.ArcGISRuntime.Geometry;
 using System;
 
@@ -25,11 +25,12 @@ namespace SampleApp.WinDesktop
 			device.MessageReceived += device_MessageReceived;
 		}
 
-		private void device_MessageReceived(NmeaParser.NmeaDevice sender, NmeaParser.Nmea.NmeaMessage args)
+		void device_MessageReceived(object sender, NmeaParser.NmeaMessageReceivedEventArgs e)
 		{
-			if (args is NmeaParser.Nmea.Gps.Gprmc)
+			var message = e.Message;
+			if (message is NmeaParser.Nmea.Gps.Gprmc)
 			{
-				var rmc = (NmeaParser.Nmea.Gps.Gprmc)args;
+				var rmc = (NmeaParser.Nmea.Gps.Gprmc)message;
 				if(rmc.Active && LocationChanged != null)
 				{
 					LocationChanged(this, new Esri.ArcGISRuntime.Location.LocationInfo()
