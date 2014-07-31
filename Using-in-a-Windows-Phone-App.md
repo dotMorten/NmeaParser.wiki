@@ -2,8 +2,7 @@ Ensure the "ID_CAP_PROXIMITY" capability is enabled in the WMAppManifest.xml fil
 
 Make sure your Bluetooth device is paired with the phone.
 
-```
-
+```csharp
 // Search for all paired devices
 PeerFinder.AlternateIdentities["Bluetooth:Paired"] = "";
 //Get all devices
