@@ -22,7 +22,7 @@ if (rfcommService != null)
 {
 	var rangeFinder = new NmeaParser.BluetoothDevice(rfcommService);
 	rangeFinder.MessageReceived += device_NmeaMessageReceived;
-	await rangeFinder.StartAsync();				
+	await rangeFinder.OpenAsync();				
 }
 ...
 private void device_NmeaMessageReceived(NmeaParser.NmeaDevice sender, NmeaParser.Nmea.NmeaMessage args)
