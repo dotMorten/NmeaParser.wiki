@@ -1,4 +1,4 @@
-Ensure the bluetooth capability is enabled by opening package.appxmanifest in a text editor, and add the following to the `<Capabilities>` section:
+To use the NMEA Parser against a bluetooth device in a Windows Store or Windows Phone WinRT/Universal App, ensure the bluetooth capability is enabled by opening package.appxmanifest in a text editor, and add the following to the `<Capabilities>` section:
 ```xml
     <m2:DeviceCapability Name="bluetooth.rfcomm">
       <m2:Device Id="any">
