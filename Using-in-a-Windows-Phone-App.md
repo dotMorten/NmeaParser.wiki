@@ -14,7 +14,7 @@ if (TruePulse360B != null)
 	var device = new NmeaParser.BluetoothDevice((PeerInformation)TruePulse360B);
 	device.MessageReceived += device_NmeaMessageReceived;
 }
-device.StartAsync();
+device.OpenAsync();
 ...
 private void device_NmeaMessageReceived(NmeaParser.NmeaDevice sender, NmeaParser.Nmea.NmeaMessage args)
 {
