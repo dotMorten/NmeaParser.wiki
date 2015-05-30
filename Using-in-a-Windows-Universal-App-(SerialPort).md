@@ -1,6 +1,4 @@
-Using in a Windows Universal App
-
-To use the NMEA Parser against a serial device in a Windows Universal app, ensure the serial device capability is enabled by opening package.appxmanifest in a text editor, and add the following to the `<Capabilities>` section:
+To use the NMEA Parser against a serial device in a Windows 10+ Universal app, ensure the serial device capability is enabled by opening package.appxmanifest in a text editor, and add the following to the `<Capabilities>` section:
 ```xml
     <DeviceCapability Name="serialcommunication" > 
       <Device Id="any"> 
