@@ -1,10 +1,10 @@
 To use the NMEA Parser against a bluetooth device in a Windows Store or Windows Phone WinRT/Universal App, ensure the bluetooth capability is enabled by opening package.appxmanifest in a text editor, and add the following to the `<Capabilities>` section:
 ```xml
-    <m2:DeviceCapability Name="bluetooth.rfcomm">
-      <m2:Device Id="any">
-        <m2:Function Type="name:serialPort" />
-      </m2:Device>
-    </m2:DeviceCapability>
+    <DeviceCapability Name="bluetooth.rfcomm">
+      <Device Id="any">
+        <Function Type="name:serialPort" />
+      </Device>
+    </DeviceCapability>
 ```
 See more here on bluetooth device capabilities in WinStore: http://msdn.microsoft.com/en-us/library/windows/apps/dn263090.aspx
 
@@ -25,7 +25,7 @@ if (rfcommService != null)
 	await rangeFinder.OpenAsync();				
 }
 ...
-private void device_NmeaMessageReceived(NmeaParser.NmeaDevice sender, NmeaParser.Nmea.NmeaMessage args)
+private void device_NmeaMessageReceived(NmeaParser.NmeaDevice sender, NmeaParser.NmeaMessageReceivedEventArgs args)
 {
    // called when a message is received
 }
