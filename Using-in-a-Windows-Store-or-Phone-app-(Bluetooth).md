@@ -25,7 +25,7 @@ if (rfcommService != null)
 	await rangeFinder.OpenAsync();				
 }
 ...
-private void device_NmeaMessageReceived(NmeaParser.NmeaDevice sender, NmeaParser.NmeaMessageReceivedEventArgs args)
+private void device_NmeaMessageReceived(object sender, NmeaParser.NmeaMessageReceivedEventArgs args)
 {
    // called when a message is received
 }
