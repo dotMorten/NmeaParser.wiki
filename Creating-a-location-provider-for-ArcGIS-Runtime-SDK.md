@@ -28,9 +28,8 @@ namespace SampleApp.WinDesktop
 		void device_MessageReceived(object sender, NmeaParser.NmeaMessageReceivedEventArgs e)
 		{
 			var message = e.Message;
-			if (message is NmeaParser.Nmea.Gps.Gprmc)
+			if (message is NmeaParser.Nmea.Gps.Gprmc rmc)
 			{
-				var rmc = (NmeaParser.Nmea.Gps.Gprmc)message;
 				if(rmc.Active && LocationChanged != null)
 				{
 					LocationChanged(this, new Esri.ArcGISRuntime.Location.LocationInfo()
