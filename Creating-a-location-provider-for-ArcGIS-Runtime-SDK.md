@@ -28,7 +28,7 @@ namespace SampleApp.WinDesktop
 		void device_MessageReceived(object sender, NmeaParser.NmeaMessageReceivedEventArgs e)
 		{
 			var message = e.Message;
-			if (message is NmeaParser.Nmea.Gps.Gprmc rmc)
+			if (message is NmeaParser.Nmea.Rmc rmc)
 			{
 				if(rmc.Active && LocationChanged != null)
 				{
